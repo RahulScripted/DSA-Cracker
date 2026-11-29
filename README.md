@@ -193,6 +193,8 @@ DSA-Cracker/
     │   └── bigCountries.sql
     ├── Combine Active & Archived User/
     │   └── combineActiveAndArchivedUser.sql
+    ├── Combine Sales Records Without Deduplication/
+    │   └── combineSalesRecordsWithoutDeduplication.sql
     ├── Contest Participation Rate/
     │   └── contestParticipationRate.sql
     ├── Customers Order Review/
@@ -335,6 +337,7 @@ DSA-Cracker/
 | Average Project Experience | 🟢 Easy | [sql](./SQL/Average%20Project%20Experience/averageProjectExperience.sql) |
 | Big Countries | 🟢 Easy | [sql](./SQL/Big%20Countries/bigCountries.sql) |
 | Combine Active & Archived User | 🟢 Easy | [sql](./SQL/Combine%20Active%20%26%20Archived%20User/combineActiveAndArchivedUser.sql) |
+| Combine Sales Records Without Deduplication | 🟢 Easy | [sql](./SQL/Combine%20Sales%20Records%20Without%20Deduplication/combineSalesRecordsWithoutDeduplication.sql) |
 | Contest Participation Rate | 🟢 Easy | [sql](./SQL/Contest%20Participation%20Rate/contestParticipationRate.sql) |
 | Customers Order Review | 🟢 Easy | [sql](./SQL/Customers%20Order%20Review/customersOrderReview.sql) |
 | Duplicate Emails | 🟢 Easy | [sql](./SQL/Duplicate%20Emails/duplicateEmail.sql) |
