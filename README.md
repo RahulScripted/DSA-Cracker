@@ -181,6 +181,7 @@ DSA-Cracker/
 │   │   └── Two Pointers/
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
+│       └── twoSum.cpp
 │
 ├── Contest/
 │   ├── Weekly/
@@ -332,6 +333,10 @@ Topic-wise problems from Striver's 180 list.
 |---------|-------|----------|
 | Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
+### Hashing
+| Problem | Topic | Solution |
+|---------|-------|----------|
+| Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
 ---
 ## 🏆 Contest
 
