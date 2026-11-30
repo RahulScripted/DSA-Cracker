@@ -172,6 +172,15 @@ DSA-Cracker/
 │   │   └── December/
 │   └── 2027/
 │
+├── Striver's 180/
+│   ├── Arrays/
+│   │   ├── Divide & Conquer/
+│   │   ├── Linear Scan/
+│   │   │   └── MajorElement-1.cpp
+│   │   └── Two Pointers/
+│   │       └── sortAnArraywith0And1.cpp
+│   └── Hashing/
+│
 ├── Contest/
 │   ├── Weekly/
 │   │   └── Contest 518/
@@ -313,6 +322,14 @@ DSA-Cracker/
 
 ---
 
+## 📖 Striver's 180
+Topic-wise problems from Striver's 180 list.
+### Arrays
+| Problem | Topic | Solution |
+|---------|-------|----------|
+| Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
+| Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
+---
 ## 🏆 Contest
 
 ### Weekly
