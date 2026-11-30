@@ -223,6 +223,8 @@ DSA-Cracker/
     │   └── findContinousRangesFromLogs.sql
     ├── Find Missing Subtask For Every Task/
     │   └── findMisssingSubtaskForEveryTask.sql
+    ├── Find Salaries Outside the Expected Range/
+    │   └── findSalariesOutsideExpectedRange.sql
     ├── Find The Most Recent Order For Each Product/
     │   └── findTheMostRecentOrderEachProduct.sql
     ├── First Login Analysis/
@@ -367,6 +369,7 @@ Topic-wise problems from Striver's 180 list.
 | Employees with the Highest Salary in Each Department | 🟢 Easy | [sql](./SQL/Employees%20with%20the%20Highest%20Salary%20in%20Each%20Department/solution.sql) |
 | Find Continous Ranges From Logs | 🟢 Easy | [sql](./SQL/Find%20Continous%20Ranges%20From%20Logs/findContinousRangesFromLogs.sql) |
 | Find Missing Subtask For Every Task | 🟢 Easy | [sql](./SQL/Find%20Missing%20Subtask%20For%20Every%20Task/findMisssingSubtaskForEveryTask.sql) |
+| Find Salaries Outside the Expected Range | 🟢 Easy | [sql](./SQL/Find%20Salaries%20Outside%20the%20Expected%20Range/findSalariesOutsideExpectedRange.sql) |
 | Find The Most Recent Order For Each Product | 🟢 Easy | [sql](./SQL/Find%20The%20Most%20Recent%20Order%20For%20Each%20Product/findTheMostRecentOrderEachProduct.sql) |
 | First Login Analysis | 🟢 Easy | [sql](./SQL/First%20Login%20Analysis/firstLogAnalysis.sql) |
 | Football Team Scores | 🟢 Easy | [sql](./SQL/Football%20Team%20Scores/footballTeamScores.sql) |
