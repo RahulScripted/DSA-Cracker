@@ -245,6 +245,8 @@ DSA-Cracker/
     │   └── footballTeamScores.sql
     ├── High Report Managers/
     │   └── highReportManagers.sql
+    ├── Highest Non-Repeating Number/
+    │   └── highestNon-RepeatingNumber.sql
     ├── Highest Order Placing Customer/
     │   └── highestOrderPlacingCustomer.sql
     ├── Immediate First Order percentage/
@@ -392,6 +394,7 @@ Topic-wise problems from Striver's 180 list.
 | First Login Analysis | 🟢 Easy | [sql](./SQL/First%20Login%20Analysis/firstLogAnalysis.sql) |
 | Football Team Scores | 🟢 Easy | [sql](./SQL/Football%20Team%20Scores/footballTeamScores.sql) |
 | High Report Managers | 🟢 Easy | [sql](./SQL/High%20Report%20Managers/highReportManagers.sql) |
+| Highest Non-Repeating Number | 🟢 Easy | [sql](./SQL/Highest%20Non-Repeating%20Number/highestNon-RepeatingNumber.sql) |
 | Highest Order Placing Customer | 🟢 Easy | [sql](./SQL/Highest%20Order%20Placing%20Customer/highestOrderPlacingCustomer.sql) |
 | Immediate First Order percentage | 🟢 Easy | [sql](./SQL/Immediate%20First%20Order%20percentage/immediateFirstOrderPercentaage.sql) |
 | Inactive Customers | 🟢 Easy | [sql](./SQL/Inactive%20Customers/inactiveCustomers.sql) |
