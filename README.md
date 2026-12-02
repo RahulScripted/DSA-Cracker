@@ -196,6 +196,11 @@ DSA-Cracker/
 │           ├── LongestResilientSubarrayII.cpp
 │           └── MaximumProductPairWithTargetSum.cpp
 │
+├── SQL 75/
+│   ├── Aggregration & Groupping/
+│   └── Querying & Filtering/
+│       └── bigCountries.sql
+│
 └── SQL/
     ├── A & B Buyers Without C/
     │   └── A&B_BuyersWithoutC.sql
@@ -412,6 +417,12 @@ Topic-wise problems from Striver's 180 list.
 
 ---
 
+## 🗃 SQL 75
+### Querying & Filtering
+| Problem | Difficulty | Solution |
+|---------|-----------|----------|
+| Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
+---
 ## 📅 POTD (Problem of the Day)
 
 Daily solutions organized by year and month.
