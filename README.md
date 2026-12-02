@@ -202,7 +202,8 @@ DSA-Cracker/
 ├── SQL 75/
 │   ├── Aggregration & Groupping/
 │   └── Querying & Filtering/
-│       └── bigCountries.sql
+│       ├── bigCountries.sql
+│       └── profitableCustomers2021.sql
 │
 └── SQL/
     ├── A & B Buyers Without C/
@@ -430,6 +431,7 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
 | Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
+| Profitable Customers 2021 | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/profitableCustomers2021.sql) |
 ---
 ## 📅 POTD (Problem of the Day)
 
