@@ -180,6 +180,7 @@ DSA-Cracker/
 │   ├── Arrays/
 │   │   ├── Divide & Conquer/
 │   │   ├── Linear Scan/
+│   │   │   ├── kadaneAlgorithm.cpp
 │   │   │   └── MajorElement-1.cpp
 │   │   └── Two Pointers/
 │   │       └── sortAnArraywith0And1.cpp
@@ -340,6 +341,7 @@ Topic-wise problems from Striver's 180 list.
 ### Arrays
 | Problem | Topic | Solution |
 |---------|-------|----------|
+| Kadane's Algorithm | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/kadaneAlgorithm.cpp) |
 | Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
 ### Hashing
