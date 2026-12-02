@@ -173,7 +173,8 @@ DSA-Cracker/
 │   │   │   ├── November-29.cpp
 │   │   │   └── November-30.cpp
 │   │   └── December/
-│   │       └── December-01.cpp
+│   │       ├── December-01.cpp
+│   │       └── December-02.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -566,7 +567,8 @@ POTD - Striver/
 │   │   ├── November-29.cpp
 │   │   └── November-30.cpp
 │   └── December/
-│       └── December-01.cpp
+│       ├── December-01.cpp
+│       └── December-02.cpp
 └── 2027/
 ```
 
