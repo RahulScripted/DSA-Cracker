@@ -184,6 +184,7 @@ DSA-Cracker/
 │   │   └── Two Pointers/
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
+│       ├── longestConsecutiveSequenceInArray.cpp
 │       └── twoSum.cpp
 │
 ├── Contest/
@@ -344,6 +345,7 @@ Topic-wise problems from Striver's 180 list.
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
+| Longest Consecutive Sequence in an Array | Hashing | [cpp](./Striver's%20180/Hashing/longestConsecutiveSequenceInArray.cpp) |
 | Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
 ---
 ## 🏆 Contest
