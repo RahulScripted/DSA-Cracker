@@ -175,15 +175,18 @@ DSA-Cracker/
 │   │   │   └── November-30.cpp
 │   │   └── December/
 │   │       ├── December-01.cpp
-│   │       └── December-02.cpp
+│   │       ├── December-02.cpp
+│   │       └── December-03.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
 │   ├── Arrays/
 │   │   ├── Divide & Conquer/
+│   │   │   └── countInversions.cpp
 │   │   ├── Linear Scan/
 │   │   │   ├── kadaneAlgorithm.cpp
-│   │   │   └── MajorElement-1.cpp
+│   │   │   ├── MajorElement-1.cpp
+│   │   │   └── MajorElement-2.cpp
 │   │   └── Two Pointers/
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
@@ -351,7 +354,9 @@ Topic-wise problems from Striver's 180 list.
 |---------|-------|----------|
 | Kadane's Algorithm | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/kadaneAlgorithm.cpp) |
 | Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
+| Majority Element II | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-2.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
+| Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
@@ -575,7 +580,8 @@ POTD - Striver/
 │   │   └── November-30.cpp
 │   └── December/
 │       ├── December-01.cpp
-│       └── December-02.cpp
+│       ├── December-02.cpp
+│       └── December-03.cpp
 └── 2027/
 ```
 
