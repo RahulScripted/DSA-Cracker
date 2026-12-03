@@ -205,6 +205,7 @@ DSA-Cracker/
 │   ├── Aggregration & Groupping/
 │   └── Querying & Filtering/
 │       ├── bigCountries.sql
+│       ├── oddNon-BoringMovies.sql
 │       └── profitableCustomers2021.sql
 │
 └── SQL/
@@ -212,6 +213,8 @@ DSA-Cracker/
     │   └── A&B_BuyersWithoutC.sql
     ├── All Product Buyers/
     │   └── allProducBuyers.sql
+    ├── Apples vs Oranges/
+    │   └── applesVsOranges.sql
     ├── Available Seat Treaks/
     │   └── availableSeatTreaks.sql
     ├── Average Project Experience/
@@ -380,6 +383,7 @@ Topic-wise problems from Striver's 180 list.
 |---------|-----------|----------|
 | A & B Buyers Without C | 🟢 Easy | [sql](./SQL/A%20%26%20B%20Buyers%20Without%20C/A%26B_BuyersWithoutC.sql) |
 | All Product Buyers | 🟢 Easy | [sql](./SQL/All%20Product%20Buyers/allProducBuyers.sql) |
+| Apples vs Oranges | 🟢 Easy | [sql](./SQL/Apples%20vs%20Oranges/applesVsOranges.sql) |
 | Available Seat Treaks | 🟢 Easy | [sql](./SQL/Available%20Seat%20Treaks/availableSeatTreaks.sql) |
 | Average Project Experience | 🟢 Easy | [sql](./SQL/Average%20Project%20Experience/averageProjectExperience.sql) |
 | Big Countries | 🟢 Easy | [sql](./SQL/Big%20Countries/bigCountries.sql) |
@@ -433,6 +437,7 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
 | Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
+| Odd Non-Boring Movies | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/oddNon-BoringMovies.sql) |
 | Profitable Customers 2021 | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/profitableCustomers2021.sql) |
 ---
 ## 📅 POTD (Problem of the Day)
