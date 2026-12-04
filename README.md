@@ -121,7 +121,8 @@ DSA-Cracker/
 │   │   └── December/
 │   │       ├── December-01.cpp
 │   │       ├── December-02.cpp
-│   │       └── December-03.cpp
+│   │       ├── December-03.cpp
+│   │       └── December-04.cpp
 │
 ├── POTD - Striver/
 │   ├── 2026/
@@ -186,11 +187,13 @@ DSA-Cracker/
 │   │   ├── Linear Scan/
 │   │   │   ├── kadaneAlgorithm.cpp
 │   │   │   ├── MajorElement-1.cpp
-│   │   │   └── MajorElement-2.cpp
+│   │   │   ├── MajorElement-2.cpp
+│   │   │   └── maximumProductSubarrayArray.cpp
 │   │   └── Two Pointers/
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
 │       ├── longestConsecutiveSequenceInArray.cpp
+│       ├── longestSubarrayWithSumK.cpp
 │       └── twoSum.cpp
 │
 ├── Contest/
@@ -358,12 +361,14 @@ Topic-wise problems from Striver's 180 list.
 | Kadane's Algorithm | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/kadaneAlgorithm.cpp) |
 | Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
 | Majority Element II | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-2.cpp) |
+| Maximum Product Subarray | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/maximumProductSubarrayArray.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
 | Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
 | Longest Consecutive Sequence in an Array | Hashing | [cpp](./Striver's%20180/Hashing/longestConsecutiveSequenceInArray.cpp) |
+| Longest Subarray With Sum K | Hashing | [cpp](./Striver's%20180/Hashing/longestSubarrayWithSumK.cpp) |
 | Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
 ---
 ## 🏆 Contest
@@ -522,7 +527,8 @@ POTD/
 │   └── December/
 │       ├── December-01.cpp
 │       ├── December-02.cpp
-│       └── December-03.cpp
+│       ├── December-03.cpp
+│       └── December-04.cpp
 └── 2027/
 ```
 
