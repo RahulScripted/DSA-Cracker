@@ -210,8 +210,10 @@ DSA-Cracker/
 │
 ├── SQL 75/
 │   ├── Aggregration & Groupping/
+│   │   └── firstLoginAnalysis.sql
 │   └── Querying & Filtering/
 │       ├── bigCountries.sql
+│       ├── exceedingTweetLength.sql
 │       ├── non-ReferredCustomers.sql
 │       ├── oddNon-BoringMovies.sql
 │       └── profitableCustomers2021.sql
@@ -269,6 +271,8 @@ DSA-Cracker/
     │   └── inactiveSelllers.sql
     ├── Instant Food Delivery/
     │   └── instantFoodDelivery.sql
+    ├── Kid-Friendly Movies in Last Month/
+    │   └── kid-FriendlyMoviesLastMonth.sql
     ├── Large Classes/
     │   └── largeClasses.sql
     ├── Low Bonus Employee/
@@ -421,6 +425,7 @@ Topic-wise problems from Striver's 180 list.
 | Inactive Customers | 🟢 Easy | [sql](./SQL/Inactive%20Customers/inactiveCustomers.sql) |
 | Inactive Sellers | 🟢 Easy | [sql](./SQL/Inactive%20Sellers/inactiveSelllers.sql) |
 | Instant Food Delivery | 🟢 Easy | [sql](./SQL/Instant%20Food%20Delivery/instantFoodDelivery.sql) |
+| Kid-Friendly Movies in Last Month | 🟢 Easy | [sql](./SQL/Kid-Friendly%20Movies%20in%20Last%20Month/kid-FriendlyMoviesLastMonth.sql) |
 | Large Classes | 🟢 Easy | [sql](./SQL/Large%20Classes/largeClasses.sql) |
 | Low Bonus Employee | 🟢 Easy | [sql](./SQL/Low%20Bonus%20Employee/lowBonusEmployee.sql) |
 | Delete Duplicate Emails | 🟢 Easy | [sql](./SQL/Delete%20Duplicate%20Emails/deleteDuplicateEmail.sql) |
@@ -452,9 +457,14 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
 | Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
+| Exceeding Tweet Length | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/exceedingTweetLength.sql) |
 | Non-Referred Customers | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/non-ReferredCustomers.sql) |
 | Odd Non-Boring Movies | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/oddNon-BoringMovies.sql) |
 | Profitable Customers 2021 | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/profitableCustomers2021.sql) |
+### Aggregation & Grouping
+| Problem | Difficulty | Solution |
+|---------|-----------|----------|
+| First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
 ---
 ## 📅 POTD (Problem of the Day)
 
