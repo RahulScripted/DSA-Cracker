@@ -208,6 +208,7 @@ DSA-Cracker/
 │   ├── Aggregration & Groupping/
 │   └── Querying & Filtering/
 │       ├── bigCountries.sql
+│       ├── non-ReferredCustomers.sql
 │       ├── oddNon-BoringMovies.sql
 │       └── profitableCustomers2021.sql
 │
@@ -274,6 +275,8 @@ DSA-Cracker/
     │   └── mostExperienceEmployeeInEachProject.sql
     ├── Most Frequent Travellers/
     │   └── mostFrequentTravellers.sql
+    ├── Most Frequently Ordered Product(s) for Each Customer/
+    │   └── mostFrequentlyOrderedProductEachCustomer.sql
     ├── Most Recent Three Orders for Each Customer/
     │   └── mostRecentThreeOrdersForEachCustomer.sql
     ├── Node Classification/
@@ -418,6 +421,7 @@ Topic-wise problems from Striver's 180 list.
 | Match Employees With Salaries | 🟢 Easy | [sql](./SQL/Match%20Employees%20With%20Salaries/matchEmployeeWithSalaries.sql) |
 | Most Experience Employee in Each Project | 🟢 Easy | [sql](./SQL/Most%20Experience%20Employee%20in%20Each%20Project/mostExperienceEmployeeInEachProject.sql) |
 | Most Frequent Travellers | 🟢 Easy | [sql](./SQL/Most%20Frequent%20Travellers/mostFrequentTravellers.sql) |
+| Most Frequently Ordered Product(s) for Each Customer | 🟢 Easy | [sql](./SQL/Most%20Frequently%20Ordered%20Product%28s%29%20for%20Each%20Customer/mostFrequentlyOrderedProductEachCustomer.sql) |
 | Most Recent Three Orders for Each Customer | 🟢 Easy | [sql](./SQL/Most%20Recent%20Three%20Orders%20for%20Each%20Customer/mostRecentThreeOrdersForEachCustomer.sql) |
 | Node Classification | 🟢 Easy | [sql](./SQL/Node%20Classification/nodeClaassification.sql) |
 | Non Refeered Customers | 🟢 Easy | [sql](./SQL/Non%20Refeered%20Customers/nonRefeeredCustomers.sql) |
@@ -442,6 +446,7 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
 | Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
+| Non-Referred Customers | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/non-ReferredCustomers.sql) |
 | Odd Non-Boring Movies | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/oddNon-BoringMovies.sql) |
 | Profitable Customers 2021 | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/profitableCustomers2021.sql) |
 ---
