@@ -178,19 +178,22 @@ DSA-Cracker/
 │   │       ├── December-01.cpp
 │   │       ├── December-02.cpp
 │   │       ├── December-03.cpp
-│   │       └── December-04.cpp
+│   │       ├── December-04.cpp
+│   │       └── December-05.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
 │   ├── Arrays/
 │   │   ├── Divide & Conquer/
-│   │   │   └── countInversions.cpp
+│   │   │   ├── countInversions.cpp
+│   │   │   └── reversePairs.cpp
 │   │   ├── Linear Scan/
 │   │   │   ├── kadaneAlgorithm.cpp
 │   │   │   ├── MajorElement-1.cpp
 │   │   │   ├── MajorElement-2.cpp
 │   │   │   └── maximumProductSubarrayArray.cpp
 │   │   └── Two Pointers/
+│   │       ├── 3Sum.cpp
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
 │       ├── longestConsecutiveSequenceInArray.cpp
@@ -367,8 +370,10 @@ Topic-wise problems from Striver's 180 list.
 | Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
 | Majority Element II | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-2.cpp) |
 | Maximum Product Subarray | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/maximumProductSubarrayArray.cpp) |
+| 3Sum | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/3Sum.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
 | Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
+| Reverse Pairs | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/reversePairs.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
@@ -604,7 +609,8 @@ POTD - Striver/
 │       ├── December-01.cpp
 │       ├── December-02.cpp
 │       ├── December-03.cpp
-│       └── December-04.cpp
+│       ├── December-04.cpp
+│       └── December-05.cpp
 └── 2027/
 ```
 
