@@ -217,6 +217,7 @@ DSA-Cracker/
 │
 ├── SQL 75/
 │   ├── Aggregration & Groupping/
+│   │   ├── employeeWorkTimeSummary.sql
 │   │   └── firstLoginAnalysis.sql
 │   └── Querying & Filtering/
 │       ├── bigCountries.sql
@@ -306,6 +307,8 @@ DSA-Cracker/
     │   └── queryQualityAnalysis.sql
     ├── Restaurant Payment Trends/
     │   └── restaurantPaymentTrends.sql
+    ├── Sales Analysis/
+    │   └── salesAnalysis.sql
     ├── Salespersons Without RED Orders/
     │   └── salespersonsWithoutREDOrders.sql
     ├── Suggested Pages/
@@ -451,6 +454,7 @@ Topic-wise problems from Striver's 180 list.
 | Product Selling Price Report | 🟢 Easy | [sql](./SQL/Product%20Selling%20Price%20Report/productSellingPriceReport.sql) |
 | Query Quality Analysis | 🟢 Easy | [sql](./SQL/Query%20Quality%20Analysis/queryQualityAnalysis.sql) |
 | Restaurant Payment Trends | 🟢 Easy | [sql](./SQL/Restaurant%20Payment%20Trends/restaurantPaymentTrends.sql) |
+| Sales Analysis | 🟢 Easy | [sql](./SQL/Sales%20Analysis/salesAnalysis.sql) |
 | Salespersons Without RED Orders | 🟢 Easy | [sql](./SQL/Salespersons%20Without%20RED%20Orders/salespersonsWithoutREDOrders.sql) |
 | Suggested Pages | 🟢 Easy | [sql](./SQL/Suggested%20Pages/suggestedPages.sql) |
 | Top 3 Salaries Per Department | 🟢 Easy | [sql](./SQL/Top%203%20Salaries%20Per%20Department/top3SalariesPerDepartment.sql) |
@@ -475,6 +479,7 @@ Topic-wise problems from Striver's 180 list.
 ### Aggregation & Grouping
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
+| Employee Work Time Summary | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/employeeWorkTimeSummary.sql) |
 | First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
 ---
 ## 📅 POTD (Problem of the Day)
