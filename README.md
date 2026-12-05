@@ -180,7 +180,8 @@ DSA-Cracker/
 │   │       ├── December-02.cpp
 │   │       ├── December-03.cpp
 │   │       ├── December-04.cpp
-│   │       └── December-05.cpp
+│   │       ├── December-05.cpp
+│   │       └── December-07.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -195,8 +196,10 @@ DSA-Cracker/
 │   │   │   └── maximumProductSubarrayArray.cpp
 │   │   └── Two Pointers/
 │   │       ├── 3Sum.cpp
+│   │       ├── nextPermutation.cpp
 │   │       └── sortAnArraywith0And1.cpp
 │   └── Hashing/
+│       ├── countSubarraysWithGivenSum.cpp
 │       ├── longestConsecutiveSequenceInArray.cpp
 │       ├── longestSubarrayWithSumK.cpp
 │       └── twoSum.cpp
@@ -372,12 +375,14 @@ Topic-wise problems from Striver's 180 list.
 | Majority Element II | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-2.cpp) |
 | Maximum Product Subarray | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/maximumProductSubarrayArray.cpp) |
 | 3Sum | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/3Sum.cpp) |
+| Next Permutation | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/nextPermutation.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
 | Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
 | Reverse Pairs | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/reversePairs.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
+| Count Subarrays With Given Sum | Hashing | [cpp](./Striver's%20180/Hashing/countSubarraysWithGivenSum.cpp) |
 | Longest Consecutive Sequence in an Array | Hashing | [cpp](./Striver's%20180/Hashing/longestConsecutiveSequenceInArray.cpp) |
 | Longest Subarray With Sum K | Hashing | [cpp](./Striver's%20180/Hashing/longestSubarrayWithSumK.cpp) |
 | Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
@@ -612,7 +617,8 @@ POTD - Striver/
 │       ├── December-02.cpp
 │       ├── December-03.cpp
 │       ├── December-04.cpp
-│       └── December-05.cpp
+│       ├── December-05.cpp
+│       └── December-07.cpp
 └── 2027/
 ```
 
