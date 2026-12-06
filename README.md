@@ -1,663 +1,94 @@
 <div align="center">
 
-# 🧠 DSA-Cracker
+# DSA-Cracker
 
-### A structured DSA interview-preparation repository
+A collection of Data Structures and Algorithms solutions, SQL queries, contest problems, and daily practice.
 
-Optimized solutions · Complexity analysis · Progressive difficulty · Multi-language support
-
-<br/>
-
-![C++](https://img.shields.io/badge/C++-Solutions-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Solutions-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-POTD-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Active-22c55e?style=for-the-badge)
+[![C++](https://img.shields.io/badge/C++-Solutions-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![SQL](https://img.shields.io/badge/SQL-Solutions-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#sql)
+[![Status](https://img.shields.io/badge/Status-Active-22c55e?style=for-the-badge)](#)
 
 </div>
 
 ---
 
-## 📁 Repository Structure
+## Repository
 
-```
-DSA-Cracker/
-├── Question Bank/
-│   ├── Best time to buy and sell stock/
-│   │   ├── bestTimeBuyAndSellStockI.cpp
-│   │   ├── bestTimeBuyAndSellStockII.cpp
-│   │   └── bestTimeBuyAndSellStockIII.cpp
-│   ├── Binary Search/
-│   │   └── binarySearch.cpp
-│   ├── Coin Change/
-│   │   ├── coinChangeI.cpp
-│   │   └── coinChangeII.cpp
-│   ├── Contains Duplicate/
-│   │   ├── containsDuplicateI.cpp
-│   │   └── containsDuplicateII.cpp
-│   ├── Detect Capital/
-│   │   └── detectCapital.cpp
-│   ├── Find The Duplicate Number/
-│   │   └── findTheDuplicateNumber.cpp
-│   ├── Linked List Cycle/
-│   │   ├── linkedListCycleI.cpp
-│   │   └── linkedListCycleII.cpp
-│   ├── Longest Substring Without Repeating Characters/
-│   │   └── longestSubstringWithoutRepeatingCharacters.cpp
-│   ├── Missing Number/
-│   │   └── missingNumber.cpp
-│   ├── Move Zeroes/
-│   │   └── MovesZeroes.cpp
-│   ├── Rotate Array/
-│   │   └── rotateArray.cpp
-│   ├── Two Sum/
-│   │   └── twoSum.cpp
-│   └── Valid Palindrome/
-│       └── validPalindrome.cpp
-│
-├── POTD/
-│   ├── 2026/
-│   │   ├── August/
-│   │   │   ├── August-30.cpp
-│   │   │   └── August-31.cpp
-│   │   ├── September/
-│   │   │   ├── September-02.cpp
-│   │   │   ├── September-03.cpp
-│   │   │   ├── September-04.cpp
-│   │   │   ├── September-06.cpp
-│   │   │   ├── September-07.cpp
-│   │   │   ├── September-08.cpp
-│   │   │   ├── September-09.cpp
-│   │   │   ├── September-10.cpp
-│   │   │   ├── September-11.cpp
-│   │   │   ├── September-14.cpp
-│   │   │   ├── September-15.cpp
-│   │   │   ├── September-16.cpp
-│   │   │   ├── September-17.cpp
-│   │   │   ├── September-20.cpp
-│   │   │   ├── September-21.cpp
-│   │   │   ├── September-23.cpp
-│   │   │   ├── September-24.cpp
-│   │   │   ├── September-25.cpp
-│   │   │   ├── September-26.cpp
-│   │   │   ├── September-27.cpp
-│   │   │   ├── September-28.cpp
-│   │   │   ├── September-29.cpp
-│   │   │   └── September-30.cpp
-│   │   ├── October/
-│   │       ├── October-01.cpp
-│   │       ├── October-02.cpp
-│   │       ├── October-03.cpp
-│   │       ├── October-04.cpp
-│   │       ├── October-05.cpp
-│   │       ├── October-06.cpp
-│   │       ├── October-07.cpp
-│   │       ├── October-08.cpp
-│   │       ├── October-09.cpp
-│   │       └── October-10.cpp
-│   │   ├── November/
-│   │       ├── November-06.cpp
-│   │       ├── November-07.cpp
-│   │       ├── November-08.cpp
-│   │       ├── November-09.cpp
-│   │       ├── November-10.cpp
-│   │       ├── November-11.cpp
-│   │       ├── November-12.cpp
-│   │       ├── November-15.cpp
-│   │       ├── November-16.cpp
-│   │       ├── November-17.cpp
-│   │       ├── November-18.cpp
-│   │       ├── November-19.cpp
-│   │       ├── November-20.cpp
-│   │       ├── November-21.cpp
-│   │       ├── November-22.cpp
-│   │       ├── November-23.cpp
-│   │       ├── November-24.cpp
-│   │       ├── November-25.cpp
-│   │       ├── November-26.cpp
-│   │       ├── November-27.cpp
-│   │       ├── November-28.cpp
-│   │       ├── November-29.cpp
-│   │       └── November-30.cpp
-│   │   └── December/
-│   │       ├── December-01.cpp
-│   │       ├── December-02.cpp
-│   │       ├── December-03.cpp
-│   │       ├── December-04.cpp
-│   │       └── December-05.cpp
-│
-├── POTD - Striver/
-│   ├── 2026/
-│   │   ├── October/
-│   │   │   ├── October-12.cpp
-│   │   │   ├── October-13.cpp
-│   │   │   ├── October-14.cpp
-│   │   │   ├── October-15.cpp
-│   │   │   ├── October-16.cpp
-│   │   │   ├── October-17.cpp
-│   │   │   ├── October-18.cpp
-│   │   │   ├── October-19.cpp
-│   │   │   ├── October-20.cpp
-│   │   │   ├── October-22.cpp
-│   │   │   ├── October-23.cpp
-│   │   │   ├── October-24.cpp
-│   │   │   ├── October-26.cpp
-│   │   │   ├── October-27.cpp
-│   │   │   ├── October-28.cpp
-│   │   │   ├── October-29.cpp
-│   │   │   ├── October-30.cpp
-│   │   │   └── October-31.cpp
-│   │   ├── November/
-│   │   │   ├── November-01.cpp
-│   │   │   ├── November-02.cpp
-│   │   │   ├── November-03.cpp
-│   │   │   ├── November-04.cpp
-│   │   │   ├── November-05.cpp
-│   │   │   ├── November-06.cpp
-│   │   │   ├── November-07.cpp
-│   │   │   ├── November-08.cpp
-│   │   │   ├── November-09.cpp
-│   │   │   ├── November-10.cpp
-│   │   │   ├── November-11.cpp
-│   │   │   ├── November-12.cpp
-│   │   │   ├── November-15.cpp
-│   │   │   ├── November-16.cpp
-│   │   │   ├── November-17.cpp
-│   │   │   ├── November-18.cpp
-│   │   │   ├── November-19.cpp
-│   │   │   ├── November-20.cpp
-│   │   │   ├── November-21.cpp
-│   │   │   ├── November-22.cpp
-│   │   │   ├── November-23.cpp
-│   │   │   ├── November-24.cpp
-│   │   │   ├── November-25.cpp
-│   │   │   ├── November-26.cpp
-│   │   │   ├── November-27.cpp
-│   │   │   ├── November-28.cpp
-│   │   │   ├── November-29.cpp
-│   │   │   └── November-30.cpp
-│   │   └── December/
-│   │       ├── December-01.cpp
-│   │       ├── December-02.cpp
-│   │       ├── December-03.cpp
-│   │       ├── December-04.cpp
-│   │       ├── December-05.cpp
-│   │       └── December-07.cpp
-│   └── 2027/
-│
-├── Striver's 180/
-│   ├── Arrays/
-│   │   ├── Divide & Conquer/
-│   │   │   ├── countInversions.cpp
-│   │   │   └── reversePairs.cpp
-│   │   ├── Linear Scan/
-│   │   │   ├── kadaneAlgorithm.cpp
-│   │   │   ├── MajorElement-1.cpp
-│   │   │   ├── MajorElement-2.cpp
-│   │   │   └── maximumProductSubarrayArray.cpp
-│   │   └── Two Pointers/
-│   │       ├── 3Sum.cpp
-│   │       ├── nextPermutation.cpp
-│   │       └── sortAnArraywith0And1.cpp
-│   └── Hashing/
-│       ├── countSubarraysWithGivenSum.cpp
-│       ├── longestConsecutiveSequenceInArray.cpp
-│       ├── longestSubarrayWithSumK.cpp
-│       └── twoSum.cpp
-│
-├── Contest/
-│   ├── Weekly/
-│   │   └── Contest 518/
-│   │       ├── Problem4043.cpp
-│   │       └── Problem-4044.cpp
-│   └── Bi-Weekly/
-│       └── Contest 193/
-│           ├── LongestResilientSubarrayI.cpp
-│           ├── LongestResilientSubarrayII.cpp
-│           └── MaximumProductPairWithTargetSum.cpp
-│
-├── SQL 75/
-│   ├── Aggregration & Groupping/
-│   │   ├── employeeWorkTimeSummary.sql
-│   │   └── firstLoginAnalysis.sql
-│   └── Querying & Filtering/
-│       ├── bigCountries.sql
-│       ├── exceedingTweetLength.sql
-│       ├── non-ReferredCustomers.sql
-│       ├── oddNon-BoringMovies.sql
-│       └── profitableCustomers2021.sql
-│
-└── SQL/
-    ├── A & B Buyers Without C/
-    │   └── A&B_BuyersWithoutC.sql
-    ├── All Product Buyers/
-    │   └── allProducBuyers.sql
-    ├── Apples vs Oranges/
-    │   └── applesVsOranges.sql
-    ├── Available Seat Treaks/
-    │   └── availableSeatTreaks.sql
-    ├── Average Project Experience/
-    │   └── averageProjectExperience.sql
-    ├── Big Countries/
-    │   └── bigCountries.sql
-    ├── Combine Active & Archived User/
-    │   └── combineActiveAndArchivedUser.sql
-    ├── Combine Sales Records Without Deduplication/
-    │   └── combineSalesRecordsWithoutDeduplication.sql
-    ├── Contest Participation Rate/
-    │   └── contestParticipationRate.sql
-    ├── Customers Order Review/
-    │   └── customersOrderReview.sql
-    ├── Delete Duplicate Emails/
-    │   └── deleteDuplicateEmail.sql
-    ├── Duplicate Emails/
-    │   └── duplicateEmail.sql
-    ├── Employee Earning More Than Manager/
-    │   └── employeeEarningMoreThanManager.sql
-    ├── Employees with the Highest Salary in Each Department/
-    │   └── solution.sql
-    ├── Find Continous Ranges From Logs/
-    │   └── findContinousRangesFromLogs.sql
-    ├── Find Missing Subtask For Every Task/
-    │   └── findMisssingSubtaskForEveryTask.sql
-    ├── Find Salaries Outside the Expected Range/
-    │   └── findSalariesOutsideExpectedRange.sql
-    ├── Find The Most Recent Order For Each Product/
-    │   └── findTheMostRecentOrderEachProduct.sql
-    ├── First Login Analysis/
-    │   └── firstLogAnalysis.sql
-    ├── Football Team Scores/
-    │   └── footballTeamScores.sql
-    ├── High Report Managers/
-    │   └── highReportManagers.sql
-    ├── Highest Non-Repeating Number/
-    │   └── highestNon-RepeatingNumber.sql
-    ├── Highest Order Placing Customer/
-    │   └── highestOrderPlacingCustomer.sql
-    ├── Immediate First Order percentage/
-    │   └── immediateFirstOrderPercentaage.sql
-    ├── Inactive Sellers/
-    │   └── inactiveSelllers.sql
-    ├── Instant Food Delivery/
-    │   └── instantFoodDelivery.sql
-    ├── Kid-Friendly Movies in Last Month/
-    │   └── kid-FriendlyMoviesLastMonth.sql
-    ├── Large Classes/
-    │   └── largeClasses.sql
-    ├── Low Bonus Employee/
-    │   └── lowBonusEmployee.sql
-    ├── Match Employees With Salaries/
-    │   └── matchEmployeeWithSalaries.sql
-    ├── Most Experience Employee in Each Project/
-    │   └── mostExperienceEmployeeInEachProject.sql
-    ├── Most Frequent Travellers/
-    │   └── mostFrequentTravellers.sql
-    ├── Most Frequently Ordered Product(s) for Each Customer/
-    │   └── mostFrequentlyOrderedProductEachCustomer.sql
-    ├── Most Recent Three Orders for Each Customer/
-    │   └── mostRecentThreeOrdersForEachCustomer.sql
-    ├── Node Classification/
-    │   └── nodeClaassification.sql
-    ├── Non Refeered Customers/
-    │   └── nonRefeeredCustomers.sql
-    ├── Odd No-boaring Movies/
-    │   └── oddNonBoaringMovies.sql
-    ├── Product Selling Price Report/
-    │   └── productSellingPriceReport.sql
-    ├── Query Quality Analysis/
-    │   └── queryQualityAnalysis.sql
-    ├── Restaurant Payment Trends/
-    │   └── restaurantPaymentTrends.sql
-    ├── Sales Analysis/
-    │   └── salesAnalysis.sql
-    ├── Salespersons Without RED Orders/
-    │   └── salespersonsWithoutREDOrders.sql
-    ├── Suggested Pages/
-    │   └── suggestedPages.sql
-    ├── Top 3 Salaries Per Department/
-    │   └── top3SalariesPerDepartment.sql
-    ├── Top Grade Per Student/
-    │   └── topGradePerStudent.sql
-    ├── Top Ratings In February 2020/
-    │   └── topRatingsInFebruary2020.sql
-    ├── Track Continuous Periods of Task Failures and Successes/
-    │   └── trackContinuousPeriodsTaskFailuresAndSuccesses.sql
-    ├── Unique Subject Per Teacher/
-    │   └── uniqueSubjectPerTeacher.sql
-    ├── Visitor Without Transaction/
-    │   └── visitorWithoutTransaction.sql
-    └── Warmer Days/
-        └── warmerDays.sql
-```
+| Section | Description |
+|---|---|
+| [Question Bank](./Question%20Bank/) | Topic and problem-specific C++ solutions |
+| [Practice](./Practice/) | Additional hands-on problem solutions |
+| [Striver's 180](./Striver's%20180/) | Solutions organized around Striver's DSA sheet |
+| [POTD](./POTD/) | Daily LeetCode problem solutions by year and month |
+| [POTD - Striver](./POTD%20-%20Striver/) | Daily Striver challenge solutions by year and month |
+| [Contest](./Contest/) | Weekly and biweekly contest solutions |
+| [SQL](./SQL/) | SQL problem solutions |
+| [SQL 75](./SQL%2075/) | Curated SQL 75 solutions |
 
----
+## Latest progress
 
-## 📚 Question Bank
+- **LeetCode POTD:** December 2026 solutions are available through [December 6](./POTD/2026/December/December-06.cpp).
+- **Striver POTD:** December 2026 solutions are available through [December 7](./POTD%20-%20Striver/2026/December/December-07.cpp).
+- Both the LeetCode and Striver POTD tracks also contain 2027 directories for future solutions.
 
-### 🟢 Easy
+## Highlights
 
-| Problem | Topic | Solution |
-|---------|-------|----------|
-| Best Time to Buy and Sell Stock I | Arrays / Sliding Window | [cpp](./Question%20Bank/Best%20time%20to%20buy%20and%20sell%20stock/bestTimeBuyAndSellStockI.cpp) |
-| Best Time to Buy and Sell Stock II | Arrays / Greedy | [cpp](./Question%20Bank/Best%20time%20to%20buy%20and%20sell%20stock/bestTimeBuyAndSellStockII.cpp) |
-| Binary Search | Binary Search | [cpp](./Question%20Bank/Binary%20Search/binarySearch.cpp) |
-| Contains Duplicate I | Arrays / Hashing | [cpp](./Question%20Bank/Contains%20Duplicate/containsDuplicateI.cpp) |
-| Contains Duplicate II | Sliding Window / Hashing | [cpp](./Question%20Bank/Contains%20Duplicate/containsDuplicateII.cpp) |
-| Detect Capital | Strings | [cpp](./Question%20Bank/Detect%20Capital/detectCapital.cpp) |
-| Linked List Cycle I | Linked List / Floyd's Cycle | [cpp](./Question%20Bank/Linked%20List%20Cycle/linkedListCycleI.cpp) |
-| Longest Substring Without Repeating Characters | Sliding Window / Hashing | [cpp](./Question%20Bank/Longest%20Substring%20Without%20Repeating%20Characters/longestSubstringWithoutRepeatingCharacters.cpp) |
-| Missing Number | Arrays / Math / XOR | [cpp](./Question%20Bank/Missing%20Number/missingNumber.cpp) |
-| Move Zeroes | Two Pointers | [cpp](./Question%20Bank/Move%20Zeroes/MovesZeroes.cpp) |
-| Rotate Array | Arrays / Two Pointers | [cpp](./Question%20Bank/Rotate%20Array/rotateArray.cpp) |
-| Two Sum | Arrays / Hashing | [cpp](./Question%20Bank/Two%20Sum/twoSum.cpp) |
-| Valid Palindrome | Strings / Two Pointers | [cpp](./Question%20Bank/Valid%20Palindrome/validPalindrome.cpp) |
+### Topic practice
 
-### 🟡 Medium
+- [Best Time to Buy and Sell Stock](./Question%20Bank/Best%20time%20to%20buy%20and%20sell%20stock/)
+- [Binary Search](./Question%20Bank/Binary%20Search/)
+- [Coin Change](./Question%20Bank/Coin%20Change/)
+- [Contains Duplicate](./Question%20Bank/Contains%20Duplicate/)
+- [Linked List Cycle](./Question%20Bank/Linked%20List%20Cycle/)
+- [Longest Substring Without Repeating Characters](./Question%20Bank/Longest%20Substring%20Without%20Repeating%20Characters/)
+- [Two Sum](./Question%20Bank/Two%20Sum/)
 
-| Problem | Topic | Solution |
-|---------|-------|----------|
-| Coin Change I | Dynamic Programming | [cpp](./Question%20Bank/Coin%20Change/coinChangeI.cpp) |
-| Coin Change II | Dynamic Programming | [cpp](./Question%20Bank/Coin%20Change/coinChangeII.cpp) |
-| Find The Duplicate Number | Arrays / Floyd's Cycle | [cpp](./Question%20Bank/Find%20The%20Duplicate%20Number/findTheDuplicateNumber.cpp) |
-| Linked List Cycle II | Linked List / Floyd's Cycle | [cpp](./Question%20Bank/Linked%20List%20Cycle/linkedListCycleII.cpp) |
+### Striver's 180
 
-### 🔴 Hard
+- [Arrays](./Striver's%20180/Arrays/)
+- [Hashing](./Striver's%20180/Hashing/)
 
-| Problem | Topic | Solution |
-|---------|-------|----------|
-| Best Time to Buy and Sell Stock III | Arrays / DP | [cpp](./Question%20Bank/Best%20time%20to%20buy%20and%20sell%20stock/bestTimeBuyAndSellStockIII.cpp) |
+### Contest
 
----
+- [Weekly contests](./Contest/Weekly/)
+- [Biweekly contests](./Contest/Bi-Weekly/)
 
-## 📖 Striver's 180
-Topic-wise problems from Striver's 180 list.
-### Arrays
-| Problem | Topic | Solution |
-|---------|-------|----------|
-| Kadane's Algorithm | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/kadaneAlgorithm.cpp) |
-| Majority Element I | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-1.cpp) |
-| Majority Element II | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/MajorElement-2.cpp) |
-| Maximum Product Subarray | Linear Scan | [cpp](./Striver's%20180/Arrays/Linear%20Scan/maximumProductSubarrayArray.cpp) |
-| 3Sum | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/3Sum.cpp) |
-| Next Permutation | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/nextPermutation.cpp) |
-| Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
-| Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
-| Reverse Pairs | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/reversePairs.cpp) |
-### Hashing
-| Problem | Topic | Solution |
-|---------|-------|----------|
-| Count Subarrays With Given Sum | Hashing | [cpp](./Striver's%20180/Hashing/countSubarraysWithGivenSum.cpp) |
-| Longest Consecutive Sequence in an Array | Hashing | [cpp](./Striver's%20180/Hashing/longestConsecutiveSequenceInArray.cpp) |
-| Longest Subarray With Sum K | Hashing | [cpp](./Striver's%20180/Hashing/longestSubarrayWithSumK.cpp) |
-| Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
----
-## 🏆 Contest
+## SQL
 
-### Weekly
+The [SQL collection](./SQL/) covers filtering, joins, aggregation, window functions, ranking, deduplication, and date-based analysis.
 
-| Contest | Problem | Solution |
-|---------|---------|----------|
-| Contest 518 | Problem 4043 | [cpp](./Contest/Weekly/Contest%20518/Problem4043.cpp) |
-| Contest 518 | Problem 4044 | [cpp](./Contest/Weekly/Contest%20518/Problem-4044.cpp) |
+The [SQL 75 collection](./SQL%2075/) is grouped by:
 
-### Bi-Weekly
+- [Querying and Filtering](./SQL%2075/Querying%20%26%20Filtering/)
+- [Aggregation and Grouping](./SQL%2075/Aggregration%20%26%20Groupping/)
 
-| Contest | Problem | Solution |
-|---------|---------|----------|
-| Contest 193 | Longest Resilient Subarray I | [cpp](./Contest/Bi-Weekly/Contest%20193/LongestResilientSubarrayI.cpp) |
-| Contest 193 | Longest Resilient Subarray II | [cpp](./Contest/Bi-Weekly/Contest%20193/LongestResilientSubarrayII.cpp) |
-| Contest 193 | Maximum Product Pair With Target Sum | [cpp](./Contest/Bi-Weekly/Contest%20193/MaximumProductPairWithTargetSum.cpp) |
+## Getting started
 
----
-
-## 🗄️ SQL Problems
-
-| Problem | Difficulty | Solution |
-|---------|-----------|----------|
-| A & B Buyers Without C | 🟢 Easy | [sql](./SQL/A%20%26%20B%20Buyers%20Without%20C/A%26B_BuyersWithoutC.sql) |
-| All Product Buyers | 🟢 Easy | [sql](./SQL/All%20Product%20Buyers/allProducBuyers.sql) |
-| Apples vs Oranges | 🟢 Easy | [sql](./SQL/Apples%20vs%20Oranges/applesVsOranges.sql) |
-| Available Seat Treaks | 🟢 Easy | [sql](./SQL/Available%20Seat%20Treaks/availableSeatTreaks.sql) |
-| Average Project Experience | 🟢 Easy | [sql](./SQL/Average%20Project%20Experience/averageProjectExperience.sql) |
-| Big Countries | 🟢 Easy | [sql](./SQL/Big%20Countries/bigCountries.sql) |
-| Combine Active & Archived User | 🟢 Easy | [sql](./SQL/Combine%20Active%20%26%20Archived%20User/combineActiveAndArchivedUser.sql) |
-| Combine Sales Records Without Deduplication | 🟢 Easy | [sql](./SQL/Combine%20Sales%20Records%20Without%20Deduplication/combineSalesRecordsWithoutDeduplication.sql) |
-| Contest Participation Rate | 🟢 Easy | [sql](./SQL/Contest%20Participation%20Rate/contestParticipationRate.sql) |
-| Customers Order Review | 🟢 Easy | [sql](./SQL/Customers%20Order%20Review/customersOrderReview.sql) |
-| Duplicate Emails | 🟢 Easy | [sql](./SQL/Duplicate%20Emails/duplicateEmail.sql) |
-| Employee Earning More Than Manager | 🟢 Easy | [sql](./SQL/Employee%20Earning%20More%20Than%20Manager/employeeEarningMoreThanManager.sql) |
-| Employees with the Highest Salary in Each Department | 🟢 Easy | [sql](./SQL/Employees%20with%20the%20Highest%20Salary%20in%20Each%20Department/solution.sql) |
-| Find Continous Ranges From Logs | 🟢 Easy | [sql](./SQL/Find%20Continous%20Ranges%20From%20Logs/findContinousRangesFromLogs.sql) |
-| Find Missing Subtask For Every Task | 🟢 Easy | [sql](./SQL/Find%20Missing%20Subtask%20For%20Every%20Task/findMisssingSubtaskForEveryTask.sql) |
-| Find Salaries Outside the Expected Range | 🟢 Easy | [sql](./SQL/Find%20Salaries%20Outside%20the%20Expected%20Range/findSalariesOutsideExpectedRange.sql) |
-| Find The Most Recent Order For Each Product | 🟢 Easy | [sql](./SQL/Find%20The%20Most%20Recent%20Order%20For%20Each%20Product/findTheMostRecentOrderEachProduct.sql) |
-| First Login Analysis | 🟢 Easy | [sql](./SQL/First%20Login%20Analysis/firstLogAnalysis.sql) |
-| Football Team Scores | 🟢 Easy | [sql](./SQL/Football%20Team%20Scores/footballTeamScores.sql) |
-| High Report Managers | 🟢 Easy | [sql](./SQL/High%20Report%20Managers/highReportManagers.sql) |
-| Highest Non-Repeating Number | 🟢 Easy | [sql](./SQL/Highest%20Non-Repeating%20Number/highestNon-RepeatingNumber.sql) |
-| Highest Order Placing Customer | 🟢 Easy | [sql](./SQL/Highest%20Order%20Placing%20Customer/highestOrderPlacingCustomer.sql) |
-| Immediate First Order percentage | 🟢 Easy | [sql](./SQL/Immediate%20First%20Order%20percentage/immediateFirstOrderPercentaage.sql) |
-| Inactive Customers | 🟢 Easy | [sql](./SQL/Inactive%20Customers/inactiveCustomers.sql) |
-| Inactive Sellers | 🟢 Easy | [sql](./SQL/Inactive%20Sellers/inactiveSelllers.sql) |
-| Instant Food Delivery | 🟢 Easy | [sql](./SQL/Instant%20Food%20Delivery/instantFoodDelivery.sql) |
-| Kid-Friendly Movies in Last Month | 🟢 Easy | [sql](./SQL/Kid-Friendly%20Movies%20in%20Last%20Month/kid-FriendlyMoviesLastMonth.sql) |
-| Large Classes | 🟢 Easy | [sql](./SQL/Large%20Classes/largeClasses.sql) |
-| Low Bonus Employee | 🟢 Easy | [sql](./SQL/Low%20Bonus%20Employee/lowBonusEmployee.sql) |
-| Delete Duplicate Emails | 🟢 Easy | [sql](./SQL/Delete%20Duplicate%20Emails/deleteDuplicateEmail.sql) |
-| Match Employees With Salaries | 🟢 Easy | [sql](./SQL/Match%20Employees%20With%20Salaries/matchEmployeeWithSalaries.sql) |
-| Most Experience Employee in Each Project | 🟢 Easy | [sql](./SQL/Most%20Experience%20Employee%20in%20Each%20Project/mostExperienceEmployeeInEachProject.sql) |
-| Most Frequent Travellers | 🟢 Easy | [sql](./SQL/Most%20Frequent%20Travellers/mostFrequentTravellers.sql) |
-| Most Frequently Ordered Product(s) for Each Customer | 🟢 Easy | [sql](./SQL/Most%20Frequently%20Ordered%20Product%28s%29%20for%20Each%20Customer/mostFrequentlyOrderedProductEachCustomer.sql) |
-| Most Recent Three Orders for Each Customer | 🟢 Easy | [sql](./SQL/Most%20Recent%20Three%20Orders%20for%20Each%20Customer/mostRecentThreeOrdersForEachCustomer.sql) |
-| Node Classification | 🟢 Easy | [sql](./SQL/Node%20Classification/nodeClaassification.sql) |
-| Non Refeered Customers | 🟢 Easy | [sql](./SQL/Non%20Refeered%20Customers/nonRefeeredCustomers.sql) |
-| Odd No-boaring Movies | 🟢 Easy | [sql](./SQL/Odd%20No-boaring%20Movies/oddNonBoaringMovies.sql) |
-| Product Selling Price Report | 🟢 Easy | [sql](./SQL/Product%20Selling%20Price%20Report/productSellingPriceReport.sql) |
-| Query Quality Analysis | 🟢 Easy | [sql](./SQL/Query%20Quality%20Analysis/queryQualityAnalysis.sql) |
-| Restaurant Payment Trends | 🟢 Easy | [sql](./SQL/Restaurant%20Payment%20Trends/restaurantPaymentTrends.sql) |
-| Sales Analysis | 🟢 Easy | [sql](./SQL/Sales%20Analysis/salesAnalysis.sql) |
-| Salespersons Without RED Orders | 🟢 Easy | [sql](./SQL/Salespersons%20Without%20RED%20Orders/salespersonsWithoutREDOrders.sql) |
-| Suggested Pages | 🟢 Easy | [sql](./SQL/Suggested%20Pages/suggestedPages.sql) |
-| Top 3 Salaries Per Department | 🟢 Easy | [sql](./SQL/Top%203%20Salaries%20Per%20Department/top3SalariesPerDepartment.sql) |
-| Top Grade Per Student | 🟢 Easy | [sql](./SQL/Top%20Grade%20Per%20Student/topGradePerStudent.sql) |
-| Top Ratings In February 2020 | 🟢 Easy | [sql](./SQL/Top%20Ratings%20In%20February%202020/topRatingsInFebruary2020.sql) |
-| Track Continuous Periods of Task Failures and Successes | 🟢 Easy | [sql](./SQL/Track%20Continuous%20Periods%20of%20Task%20Failures%20and%20Successes/trackContinuousPeriodsTaskFailuresAndSuccesses.sql) |
-| Unique Subject Per Teacher | 🟢 Easy | [sql](./SQL/Unique%20Subject%20Per%20Teacher/uniqueSubjectPerTeacher.sql) |
-| Visitor Without Transaction | 🟢 Easy | [sql](./SQL/Visitor%20Without%20Transaction/visitorWithoutTransaction.sql) |
-| Warmer Days | 🟢 Easy | [sql](./SQL/Warmer%20Days/warmerDays.sql) |
-
----
-
-## 🗃 SQL 75
-### Querying & Filtering
-| Problem | Difficulty | Solution |
-|---------|-----------|----------|
-| Big Countries | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/bigCountries.sql) |
-| Exceeding Tweet Length | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/exceedingTweetLength.sql) |
-| Non-Referred Customers | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/non-ReferredCustomers.sql) |
-| Odd Non-Boring Movies | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/oddNon-BoringMovies.sql) |
-| Profitable Customers 2021 | 🟢 Easy | [sql](./SQL%2075/Querying%20%26%20Filtering/profitableCustomers2021.sql) |
-### Aggregation & Grouping
-| Problem | Difficulty | Solution |
-|---------|-----------|----------|
-| Employee Work Time Summary | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/employeeWorkTimeSummary.sql) |
-| First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
----
-## 📅 POTD (Problem of the Day)
-
-Daily solutions organized by year and month.
-
-```
-POTD/
-├── 2026/
-│   ├── August/
-│   │   ├── August-30.cpp
-│   │   └── August-31.cpp
-│   ├── September/
-│   │   ├── September-02.cpp
-│   │   ├── September-03.cpp
-│   │   ├── September-04.cpp
-│   │   ├── September-06.cpp
-│   │   ├── September-07.cpp
-│   │   ├── September-08.cpp
-│   │   ├── September-09.cpp
-│   │   ├── September-10.cpp
-│   │   ├── September-11.cpp
-│   │   ├── September-14.cpp
-│   │   ├── September-15.cpp
-│   │   ├── September-16.cpp
-│   │   ├── September-17.cpp
-│   │   ├── September-20.cpp
-│   │   ├── September-21.cpp
-│   │   ├── September-23.cpp
-│   │   ├── September-24.cpp
-│   │   ├── September-25.cpp
-│   │   ├── September-26.cpp
-│   │   ├── September-27.cpp
-│   │   ├── September-28.cpp
-│   │   ├── September-29.cpp
-│   │   └── September-30.cpp
-│   ├── October/
-│   │   ├── October-01.cpp
-│   │   ├── October-02.cpp
-│   │   ├── October-03.cpp
-│   │   ├── October-04.cpp
-│   │   ├── October-05.cpp
-│   │   ├── October-06.cpp
-│   │   ├── October-07.cpp
-│   │   ├── October-08.cpp
-│   │   ├── October-09.cpp
-│   │   └── October-10.cpp
-│   ├── November/
-│   │   ├── November-06.cpp
-│   │   ├── November-07.cpp
-│   │   ├── November-08.cpp
-│   │   ├── November-09.cpp
-│   │   ├── November-10.cpp
-│   │   ├── November-11.cpp
-│   │   ├── November-12.cpp
-│   │   ├── November-15.cpp
-│   │   ├── November-16.cpp
-│   │   ├── November-17.cpp
-│   │   ├── November-18.cpp
-│   │   ├── November-19.cpp
-│   │   ├── November-20.cpp
-│   │   ├── November-21.cpp
-│   │   ├── November-22.cpp
-│   │   ├── November-23.cpp
-│   │   ├── November-24.cpp
-│   │   ├── November-25.cpp
-│   │   ├── November-26.cpp
-│   │   ├── November-27.cpp
-│   │   ├── November-28.cpp
-│   │   ├── November-29.cpp
-│   │   └── November-30.cpp
-│   └── December/
-│       ├── December-01.cpp
-│       ├── December-02.cpp
-│       ├── December-03.cpp
-│       ├── December-04.cpp
-│       └── December-05.cpp
-└── 2027/
-```
-
----
-
-## 📅 POTD - Striver (Problem of the Day)
-
-Daily Striver solutions organized by year and month.
-
-```
-POTD - Striver/
-├── 2026/
-│   ├── October/
-│   │   ├── October-12.cpp
-│   │   ├── October-13.cpp
-│   │   ├── October-14.cpp
-│   │   ├── October-15.cpp
-│   │   ├── October-16.cpp
-│   │   ├── October-17.cpp
-│   │   ├── October-18.cpp
-│   │   ├── October-19.cpp
-│   │   ├── October-20.cpp
-│   │   ├── October-22.cpp
-│   │   ├── October-23.cpp
-│   │   ├── October-24.cpp
-│   │   ├── October-26.cpp
-│   │   ├── October-27.cpp
-│   │   ├── October-28.cpp
-│   │   ├── October-29.cpp
-│   │   ├── October-30.cpp
-│   │   └── October-31.cpp
-│   ├── November/
-│   │   ├── November-01.cpp
-│   │   ├── November-02.cpp
-│   │   ├── November-03.cpp
-│   │   ├── November-04.cpp
-│   │   ├── November-05.cpp
-│   │   ├── November-06.cpp
-│   │   ├── November-07.cpp
-│   │   ├── November-08.cpp
-│   │   ├── November-09.cpp
-│   │   ├── November-10.cpp
-│   │   ├── November-11.cpp
-│   │   ├── November-12.cpp
-│   │   ├── November-15.cpp
-│   │   ├── November-16.cpp
-│   │   ├── November-17.cpp
-│   │   ├── November-18.cpp
-│   │   ├── November-19.cpp
-│   │   ├── November-20.cpp
-│   │   ├── November-21.cpp
-│   │   ├── November-22.cpp
-│   │   ├── November-23.cpp
-│   │   ├── November-24.cpp
-│   │   ├── November-25.cpp
-│   │   ├── November-26.cpp
-│   │   ├── November-27.cpp
-│   │   ├── November-28.cpp
-│   │   ├── November-29.cpp
-│   │   └── November-30.cpp
-│   └── December/
-│       ├── December-01.cpp
-│       ├── December-02.cpp
-│       ├── December-03.cpp
-│       ├── December-04.cpp
-│       ├── December-05.cpp
-│       └── December-07.cpp
-└── 2027/
-```
-
----
-
-## 🚀 Getting Started
-
-Clone the repo and navigate to any problem folder:
+Clone the repository:
 
 ```bash
-git clone https://github.com/rahulgoswami/DSA-Cracker.git
-cd DSA-Cracker/Question\ Bank/<Problem>/
+git clone https://github.com/RahulScripted/DSA-Cracker.git
+cd DSA-Cracker
 ```
 
 Compile and run a C++ solution:
 
 ```bash
-g++ -O2 -o solution solution.cpp
+g++ -std=c++17 -O2 -o solution solution.cpp
 ./solution
 ```
 
----
+## Conventions
 
-## 📌 Conventions
-
-- Each problem lives in its own folder under `Question Bank/` or `POTD/`
-- File names match the problem name in camelCase
-- Every solution targets optimal time & space complexity
-- SQL solutions use standard ANSI SQL compatible with MySQL / PostgreSQL
+- C++ solutions use the `.cpp` extension.
+- SQL solutions use the `.sql` extension.
+- Solutions are organized by topic, year, month, contest, or problem set.
+- Folder names and file names generally follow the problem or date.
 
 ---
 
 <div align="center">
 
-Built by Rahul Goswami 🧠
+Built for consistent, structured DSA practice.
 
 </div>
