@@ -28,7 +28,7 @@ A collection of Data Structures and Algorithms solutions, SQL queries, contest p
 ## Latest progress
 
 - **LeetCode POTD:** December 2026 solutions are available through [December 6](./POTD/2026/December/December-06.cpp).
-- **Striver POTD:** December 2026 solutions are available through [December 7](./POTD%20-%20Striver/2026/December/December-07.cpp).
+- **Striver POTD:** December 2026 solutions are available through [December 8](./POTD%20-%20Striver/2026/December/December-08.cpp).
 - Both the LeetCode and Striver POTD tracks also contain 2027 directories for future solutions.
 
 ## Highlights
