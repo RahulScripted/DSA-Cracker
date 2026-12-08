@@ -185,6 +185,7 @@ DSA-Cracker/
 │   │       ├── December-03.cpp
 │   │       ├── December-04.cpp
 │   │       ├── December-05.cpp
+│   │       ├── December-06.cpp
 │   │       ├── December-07.cpp
 │   │       └── December-08.cpp
 │   └── 2027/
@@ -204,7 +205,8 @@ DSA-Cracker/
 │   │       ├── 4Sum.cpp
 │   │       ├── Merge2SortedArraysWithoutExtraSpace.cpp
 │   │       ├── nextPermutation.cpp
-│   │       └── sortAnArraywith0And1.cpp
+│   │       ├── sortAnArraywith0And1.cpp
+│   │       └── trappingRainWater.cpp
 │   └── Hashing/
 │       ├── countSubarraysWithGivenSum.cpp
 │       ├── longestConsecutiveSequenceInArray.cpp
@@ -400,6 +402,7 @@ Topic-wise problems from Striver's 180 list.
 | Merge Two Sorted Arrays Without Extra Space | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/Merge2SortedArraysWithoutExtraSpace.cpp) |
 | Next Permutation | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/nextPermutation.cpp) |
 | Sort an Array of 0s, 1s and 2s | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/sortAnArraywith0And1.cpp) |
+| Trapping Rain Water | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/trappingRainWater.cpp) |
 | Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
 | Reverse Pairs | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/reversePairs.cpp) |
 ### Hashing
@@ -651,6 +654,7 @@ POTD - Striver/
 │       ├── December-03.cpp
 │       ├── December-04.cpp
 │       ├── December-05.cpp
+│       ├── December-06.cpp
 │       ├── December-07.cpp
 │       └── December-08.cpp
 └── 2027/
