@@ -215,6 +215,7 @@ DSA-Cracker/
 │   ├── Aggregration & Groupping/
 │   │   ├── employeeWorkTimeSummary.sql
 │   │   ├── firstLoginAnalysis.sql
+│   │   ├── highestOrderPlacingCustomer.sql
 │   │   ├── uniqueSubjectPerTeacher.sql
 │   │   └── userFollowerCount.sql
 │   └── Querying & Filtering/
@@ -338,6 +339,8 @@ DSA-Cracker/
     │   └── trackContinuousPeriodsTaskFailuresAndSuccesses.sql
     ├── Unique Subject Per Teacher/
     │   └── uniqueSubjectPerTeacher.sql
+    ├── Valid Triangle Check/
+    │   └── validTriangleCheck.sql
     ├── Visitor Without Transaction/
     │   └── visitorWithoutTransaction.sql
     └── Warmer Days/
@@ -480,6 +483,7 @@ Topic-wise problems from Striver's 180 list.
 | Top Ratings In February 2020 | 🟢 Easy | [sql](./SQL/Top%20Ratings%20In%20February%202020/topRatingsInFebruary2020.sql) |
 | Track Continuous Periods of Task Failures and Successes | 🟢 Easy | [sql](./SQL/Track%20Continuous%20Periods%20of%20Task%20Failures%20and%20Successes/trackContinuousPeriodsTaskFailuresAndSuccesses.sql) |
 | Unique Subject Per Teacher | 🟢 Easy | [sql](./SQL/Unique%20Subject%20Per%20Teacher/uniqueSubjectPerTeacher.sql) |
+| Valid Triangle Check | 🟢 Easy | [sql](./SQL/Valid%20Triangle%20Check/validTriangleCheck.sql) |
 | Visitor Without Transaction | 🟢 Easy | [sql](./SQL/Visitor%20Without%20Transaction/visitorWithoutTransaction.sql) |
 | Warmer Days | 🟢 Easy | [sql](./SQL/Warmer%20Days/warmerDays.sql) |
 
@@ -499,6 +503,7 @@ Topic-wise problems from Striver's 180 list.
 |---------|-----------|----------|
 | Employee Work Time Summary | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/employeeWorkTimeSummary.sql) |
 | First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
+| Highest Order Placing Customer | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/highestOrderPlacingCustomer.sql) |
 | Unique Subject Per Teacher | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/uniqueSubjectPerTeacher.sql) |
 | User Follower Count | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/userFollowerCount.sql) |
 ---
