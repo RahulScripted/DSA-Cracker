@@ -126,7 +126,8 @@ DSA-Cracker/
 │   │       ├── December-05.cpp
 │   │       ├── December-06.cpp
 │   │       ├── December-07.cpp
-│   │       └── December-08.cpp
+│   │       ├── December-08.cpp
+│   │       └── December-09.cpp
 │   └── 2027/
 │
 ├── POTD - Striver/
@@ -587,7 +588,8 @@ POTD/
 │       ├── December-05.cpp
 │       ├── December-06.cpp
 │       ├── December-07.cpp
-│       └── December-08.cpp
+│       ├── December-08.cpp
+│       └── December-09.cpp
 └── 2027/
 ```
 
