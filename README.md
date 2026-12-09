@@ -188,7 +188,8 @@ DSA-Cracker/
 │   │       ├── December-05.cpp
 │   │       ├── December-06.cpp
 │   │       ├── December-07.cpp
-│   │       └── December-08.cpp
+│   │       ├── December-08.cpp
+│   │       └── December-09.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -210,6 +211,7 @@ DSA-Cracker/
 │   │       └── trappingRainWater.cpp
 │   └── Hashing/
 │       ├── countSubarraysWithGivenSum.cpp
+│       ├── countSubarraysWithGivenXOR_K.cpp
 │       ├── longestConsecutiveSequenceInArray.cpp
 │       ├── longestSubarrayWithSumK.cpp
 │       └── twoSum.cpp
@@ -413,6 +415,7 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Topic | Solution |
 |---------|-------|----------|
 | Count Subarrays With Given Sum | Hashing | [cpp](./Striver's%20180/Hashing/countSubarraysWithGivenSum.cpp) |
+| Count Subarrays With Given XOR K | Hashing | [cpp](./Striver's%20180/Hashing/countSubarraysWithGivenXOR_K.cpp) |
 | Longest Consecutive Sequence in an Array | Hashing | [cpp](./Striver's%20180/Hashing/longestConsecutiveSequenceInArray.cpp) |
 | Longest Subarray With Sum K | Hashing | [cpp](./Striver's%20180/Hashing/longestSubarrayWithSumK.cpp) |
 | Two Sum | Hashing | [cpp](./Striver's%20180/Hashing/twoSum.cpp) |
@@ -663,7 +666,8 @@ POTD - Striver/
 │       ├── December-05.cpp
 │       ├── December-06.cpp
 │       ├── December-07.cpp
-│       └── December-08.cpp
+│       ├── December-08.cpp
+│       └── December-09.cpp
 └── 2027/
 ```
 
