@@ -190,7 +190,8 @@ DSA-Cracker/
 │   │       ├── December-06.cpp
 │   │       ├── December-07.cpp
 │   │       ├── December-08.cpp
-│   │       └── December-09.cpp
+│   │       ├── December-09.cpp
+│   │       └── December-10.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -210,6 +211,12 @@ DSA-Cracker/
 │   │       ├── nextPermutation.cpp
 │   │       ├── sortAnArraywith0And1.cpp
 │   │       └── trappingRainWater.cpp
+│   ├── Binary Search/
+│   │   ├── Binary Search/
+│   │   │   └── findPeakElement.cpp
+│   │   ├── Partition Search/
+│   │   └── Search On Answer/
+│   │       └── findNthRootOfNumber.cpp
 │   └── Hashing/
 │       ├── countSubarraysWithGivenSum.cpp
 │       ├── countSubarraysWithGivenXOR_K.cpp
@@ -415,6 +422,11 @@ Topic-wise problems from Striver's 180 list.
 | Trapping Rain Water | Two Pointers | [cpp](./Striver's%20180/Arrays/Two%20Pointers/trappingRainWater.cpp) |
 | Count Inversions | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/countInversions.cpp) |
 | Reverse Pairs | Divide & Conquer | [cpp](./Striver's%20180/Arrays/Divide%20%26%20Conquer/reversePairs.cpp) |
+### Binary Search
+| Problem | Topic | Solution |
+|---------|-------|----------|
+| Find Peak Element | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/findPeakElement.cpp) |
+| Find Nth Root of a Number | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/findNthRootOfNumber.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
@@ -674,7 +686,8 @@ POTD - Striver/
 │       ├── December-06.cpp
 │       ├── December-07.cpp
 │       ├── December-08.cpp
-│       └── December-09.cpp
+│       ├── December-09.cpp
+│       └── December-10.cpp
 └── 2027/
 ```
 
