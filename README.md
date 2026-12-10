@@ -223,6 +223,7 @@ DSA-Cracker/
 │   │   ├── firstLoginAnalysis.sql
 │   │   ├── frequentActor-DirectorDuos.sql
 │   │   ├── highestOrderPlacingCustomer.sql
+│   │   ├── largeClass.sql
 │   │   ├── uniqueSubjectPerTeacher.sql
 │   │   └── userFollowerCount.sql
 │   └── Querying & Filtering/
@@ -336,6 +337,8 @@ DSA-Cracker/
     │   └── salespersonsWithoutREDOrders.sql
     ├── Suggested Pages/
     │   └── suggestedPages.sql
+    ├── Swap Consecutive Seats/
+    │   └── swapConsecutiveSeats.sql
     ├── Top 3 Salaries Per Department/
     │   └── top3SalariesPerDepartment.sql
     ├── Top Grade Per Student/
@@ -489,6 +492,7 @@ Topic-wise problems from Striver's 180 list.
 | Sales Analysis | 🟢 Easy | [sql](./SQL/Sales%20Analysis/salesAnalysis.sql) |
 | Salespersons Without RED Orders | 🟢 Easy | [sql](./SQL/Salespersons%20Without%20RED%20Orders/salespersonsWithoutREDOrders.sql) |
 | Suggested Pages | 🟢 Easy | [sql](./SQL/Suggested%20Pages/suggestedPages.sql) |
+| Swap Consecutive Seats | 🟢 Easy | [sql](./SQL/Swap%20Consecutive%20Seats/swapConsecutiveSeats.sql) |
 | Top 3 Salaries Per Department | 🟢 Easy | [sql](./SQL/Top%203%20Salaries%20Per%20Department/top3SalariesPerDepartment.sql) |
 | Top Grade Per Student | 🟢 Easy | [sql](./SQL/Top%20Grade%20Per%20Student/topGradePerStudent.sql) |
 | Top Ratings In February 2020 | 🟢 Easy | [sql](./SQL/Top%20Ratings%20In%20February%202020/topRatingsInFebruary2020.sql) |
@@ -517,6 +521,7 @@ Topic-wise problems from Striver's 180 list.
 | First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
 | Frequent Actor-Director Duos | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/frequentActor-DirectorDuos.sql) |
 | Highest Order Placing Customer | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/highestOrderPlacingCustomer.sql) |
+| Large Class | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/largeClass.sql) |
 | Unique Subject Per Teacher | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/uniqueSubjectPerTeacher.sql) |
 | User Follower Count | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/userFollowerCount.sql) |
 ---
