@@ -192,7 +192,8 @@ DSA-Cracker/
 │   │       ├── December-07.cpp
 │   │       ├── December-08.cpp
 │   │       ├── December-09.cpp
-│   │       └── December-10.cpp
+│   │       ├── December-10.cpp
+│   │       └── December-11.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -214,10 +215,12 @@ DSA-Cracker/
 │   │       └── trappingRainWater.cpp
 │   ├── Binary Search/
 │   │   ├── Binary Search/
+│   │   │   ├── findMinimumRotatedSortedArray.cpp
 │   │   │   └── findPeakElement.cpp
 │   │   ├── Partition Search/
 │   │   └── Search On Answer/
-│   │       └── findNthRootOfNumber.cpp
+│   │       ├── findNthRootOfNumber.cpp
+│   │       └── kokoEatingBananas.cpp
 │   └── Hashing/
 │       ├── countSubarraysWithGivenSum.cpp
 │       ├── countSubarraysWithGivenXOR_K.cpp
@@ -426,8 +429,10 @@ Topic-wise problems from Striver's 180 list.
 ### Binary Search
 | Problem | Topic | Solution |
 |---------|-------|----------|
+| Find Minimum in Rotated Sorted Array | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/findMinimumRotatedSortedArray.cpp) |
 | Find Peak Element | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/findPeakElement.cpp) |
 | Find Nth Root of a Number | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/findNthRootOfNumber.cpp) |
+| Koko Eating Bananas | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/kokoEatingBananas.cpp) |
 ### Hashing
 | Problem | Topic | Solution |
 |---------|-------|----------|
@@ -689,7 +694,8 @@ POTD - Striver/
 │       ├── December-07.cpp
 │       ├── December-08.cpp
 │       ├── December-09.cpp
-│       └── December-10.cpp
+│       ├── December-10.cpp
+│       └── December-11.cpp
 └── 2027/
 ```
 
