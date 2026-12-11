@@ -230,9 +230,11 @@ DSA-Cracker/
 │
 ├── SQL 75/
 │   ├── Aggregration & Groupping/
+│   │   ├── emailDuplicates.sql
 │   │   ├── employeeWorkTimeSummary.sql
 │   │   ├── firstLoginAnalysis.sql
 │   │   ├── frequentActor-DirectorDuos.sql
+│   │   ├── highestNonRepeatingNumbers.sql
 │   │   ├── highestOrderPlacingCustomer.sql
 │   │   ├── largeClass.sql
 │   │   ├── uniqueSubjectPerTeacher.sql
@@ -535,9 +537,11 @@ Topic-wise problems from Striver's 180 list.
 ### Aggregation & Grouping
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
+| Email Duplicates | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/emailDuplicates.sql) |
 | Employee Work Time Summary | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/employeeWorkTimeSummary.sql) |
 | First Login Analysis | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/firstLoginAnalysis.sql) |
 | Frequent Actor-Director Duos | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/frequentActor-DirectorDuos.sql) |
+| Highest Non-Repeating Numbers | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/highestNonRepeatingNumbers.sql) |
 | Highest Order Placing Customer | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/highestOrderPlacingCustomer.sql) |
 | Large Class | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/largeClass.sql) |
 | Unique Subject Per Teacher | 🟢 Easy | [sql](./SQL%2075/Aggregration%20%26%20Groupping/uniqueSubjectPerTeacher.sql) |
