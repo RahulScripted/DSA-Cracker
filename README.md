@@ -197,7 +197,8 @@ DSA-Cracker/
 │   │       ├── December-09.cpp
 │   │       ├── December-10.cpp
 │   │       ├── December-11.cpp
-│   │       └── December-12.cpp
+│   │       ├── December-12.cpp
+│   │       └── December-14.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -221,7 +222,8 @@ DSA-Cracker/
 │   │   ├── Binary Search/
 │   │   │   ├── findMinimumRotatedSortedArray.cpp
 │   │   │   ├── findPeakElement.cpp
-│   │   │   └── searchInRotatedSortedArray-II.cpp
+│   │   │   ├── searchInRotatedSortedArray-II.cpp
+│   │   │   └── SingleElementSortedArray.cpp
 │   │   ├── Partition Search/
 │   │   │   └── kthElementSorterArray.cpp
 │   │   └── Search On Answer/
@@ -444,6 +446,7 @@ Topic-wise problems from Striver's 180 list.
 | Find Minimum in Rotated Sorted Array | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/findMinimumRotatedSortedArray.cpp) |
 | Find Peak Element | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/findPeakElement.cpp) |
 | Search in Rotated Sorted Array II | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/searchInRotatedSortedArray-II.cpp) |
+| Single Element in a Sorted Array | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/SingleElementSortedArray.cpp) |
 | Find Nth Root of a Number | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/findNthRootOfNumber.cpp) |
 | Koko Eating Bananas | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/kokoEatingBananas.cpp) |
 | K-th Element of Two Sorted Arrays | Partition Search | [cpp](./Striver's%20180/Binary%20Search/Partition%20Search/kthElementSorterArray.cpp) |
@@ -720,7 +723,8 @@ POTD - Striver/
 │       ├── December-09.cpp
 │       ├── December-10.cpp
 │       ├── December-11.cpp
-│       └── December-12.cpp
+│       ├── December-12.cpp
+│       └── December-14.cpp
 └── 2027/
 ```
 
