@@ -248,6 +248,7 @@ DSA-Cracker/
 │   │   ├── uniqueSubjectPerTeacher.sql
 │   │   └── userFollowerCount.sql
 │   ├── Conditional Logic and Calculations/
+│   │   ├── specialBonusCalculation.sql
 │   │   └── validTriangleCheck.sql
 │   └── Querying & Filtering/
 │       ├── bigCountries.sql
@@ -298,6 +299,8 @@ DSA-Cracker/
     │   └── employeeEarningMoreThanManager.sql
     ├── Employees with the Highest Salary in Each Department/
     │   └── solution.sql
+    ├── Exceeding Tweet Length/
+    │   └── exceedingTweetLength.sql
     ├── Find Continous Ranges From Logs/
     │   └── findContinousRangesFromLogs.sql
     ├── Find Missing Subtask For Every Task/
@@ -495,6 +498,7 @@ Topic-wise problems from Striver's 180 list.
 | Duplicate Emails | 🟢 Easy | [sql](./SQL/Duplicate%20Emails/duplicateEmail.sql) |
 | Employee Earning More Than Manager | 🟢 Easy | [sql](./SQL/Employee%20Earning%20More%20Than%20Manager/employeeEarningMoreThanManager.sql) |
 | Employees with the Highest Salary in Each Department | 🟢 Easy | [sql](./SQL/Employees%20with%20the%20Highest%20Salary%20in%20Each%20Department/solution.sql) |
+| Exceeding Tweet Length | 🟢 Easy | [sql](./SQL/Exceeding%20Tweet%20Length/exceedingTweetLength.sql) |
 | Find Continous Ranges From Logs | 🟢 Easy | [sql](./SQL/Find%20Continous%20Ranges%20From%20Logs/findContinousRangesFromLogs.sql) |
 | Find Missing Subtask For Every Task | 🟢 Easy | [sql](./SQL/Find%20Missing%20Subtask%20For%20Every%20Task/findMisssingSubtaskForEveryTask.sql) |
 | Find Salaries Outside the Expected Range | 🟢 Easy | [sql](./SQL/Find%20Salaries%20Outside%20the%20Expected%20Range/findSalariesOutsideExpectedRange.sql) |
@@ -565,6 +569,7 @@ Topic-wise problems from Striver's 180 list.
 ### Conditional Logic and Calculations
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
+| Special Bonus Calculation | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/specialBonusCalculation.sql) |
 | Valid Triangle Check | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/validTriangleCheck.sql) |
 ---
 ## 📅 POTD (Problem of the Day)
