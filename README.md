@@ -254,6 +254,7 @@ DSA-Cracker/
 │   │   └── userFollowerCount.sql
 │   ├── Conditional Logic and Calculations/
 │   │   ├── instantFoodDelivery.sql
+│   │   ├── queryQualityAnalysis.sql
 │   │   ├── specialBonusCalculation.sql
 │   │   └── validTriangleCheck.sql
 │   └── Querying & Filtering/
@@ -345,6 +346,8 @@ DSA-Cracker/
     │   └── lowBonusEmployee.sql
     ├── Match Employees With Salaries/
     │   └── matchEmployeeWithSalaries.sql
+    ├── Merge Recent Orders from Multiple Sources/
+    │   └── mergeRecentOrdersFromMultipleSources.sql
     ├── Most Experience Employee in Each Project/
     │   └── mostExperienceEmployeeInEachProject.sql
     ├── Most Frequent Travellers/
@@ -529,6 +532,7 @@ Topic-wise problems from Striver's 180 list.
 | Low Bonus Employee | 🟢 Easy | [sql](./SQL/Low%20Bonus%20Employee/lowBonusEmployee.sql) |
 | Delete Duplicate Emails | 🟢 Easy | [sql](./SQL/Delete%20Duplicate%20Emails/deleteDuplicateEmail.sql) |
 | Match Employees With Salaries | 🟢 Easy | [sql](./SQL/Match%20Employees%20With%20Salaries/matchEmployeeWithSalaries.sql) |
+| Merge Recent Orders from Multiple Sources | 🟢 Easy | [sql](./SQL/Merge%20Recent%20Orders%20from%20Multiple%20Sources/mergeRecentOrdersFromMultipleSources.sql) |
 | Most Experience Employee in Each Project | 🟢 Easy | [sql](./SQL/Most%20Experience%20Employee%20in%20Each%20Project/mostExperienceEmployeeInEachProject.sql) |
 | Most Frequent Travellers | 🟢 Easy | [sql](./SQL/Most%20Frequent%20Travellers/mostFrequentTravellers.sql) |
 | Most Frequently Ordered Product(s) for Each Customer | 🟢 Easy | [sql](./SQL/Most%20Frequently%20Ordered%20Product%28s%29%20for%20Each%20Customer/mostFrequentlyOrderedProductEachCustomer.sql) |
@@ -581,6 +585,7 @@ Topic-wise problems from Striver's 180 list.
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
 | Instant Food Delivery | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/instantFoodDelivery.sql) |
+| Query Quality Analysis | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/queryQualityAnalysis.sql) |
 | Special Bonus Calculation | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/specialBonusCalculation.sql) |
 | Valid Triangle Check | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/validTriangleCheck.sql) |
 ---
