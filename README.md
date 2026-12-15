@@ -251,6 +251,7 @@ DSA-Cracker/
 │   │   ├── uniqueSubjectPerTeacher.sql
 │   │   └── userFollowerCount.sql
 │   ├── Conditional Logic and Calculations/
+│   │   ├── instantFoodDelivery.sql
 │   │   ├── specialBonusCalculation.sql
 │   │   └── validTriangleCheck.sql
 │   └── Querying & Filtering/
@@ -366,6 +367,8 @@ DSA-Cracker/
     │   └── salesAnalysis.sql
     ├── Salespersons Without RED Orders/
     │   └── salespersonsWithoutREDOrders.sql
+    ├── Students Enrolled in Courses/
+    │   └── studentsEnrolledCourses.sql
     ├── Suggested Pages/
     │   └── suggestedPages.sql
     ├── Swap Consecutive Seats/
@@ -535,6 +538,7 @@ Topic-wise problems from Striver's 180 list.
 | Restaurant Payment Trends | 🟢 Easy | [sql](./SQL/Restaurant%20Payment%20Trends/restaurantPaymentTrends.sql) |
 | Sales Analysis | 🟢 Easy | [sql](./SQL/Sales%20Analysis/salesAnalysis.sql) |
 | Salespersons Without RED Orders | 🟢 Easy | [sql](./SQL/Salespersons%20Without%20RED%20Orders/salespersonsWithoutREDOrders.sql) |
+| Students Enrolled in Courses | 🟢 Easy | [sql](./SQL/Students%20Enrolled%20in%20Courses/studentsEnrolledCourses.sql) |
 | Suggested Pages | 🟢 Easy | [sql](./SQL/Suggested%20Pages/suggestedPages.sql) |
 | Swap Consecutive Seats | 🟢 Easy | [sql](./SQL/Swap%20Consecutive%20Seats/swapConsecutiveSeats.sql) |
 | Top 3 Salaries Per Department | 🟢 Easy | [sql](./SQL/Top%203%20Salaries%20Per%20Department/top3SalariesPerDepartment.sql) |
@@ -573,6 +577,7 @@ Topic-wise problems from Striver's 180 list.
 ### Conditional Logic and Calculations
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
+| Instant Food Delivery | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/instantFoodDelivery.sql) |
 | Special Bonus Calculation | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/specialBonusCalculation.sql) |
 | Valid Triangle Check | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/validTriangleCheck.sql) |
 ---
