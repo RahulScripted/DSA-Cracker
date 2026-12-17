@@ -134,7 +134,8 @@ DSA-Cracker/
 │   │       ├── December-13.cpp
 │   │       ├── December-14.cpp
 │   │       ├── December-15.cpp
-│   │       └── December-16.cpp
+│   │       ├── December-16.cpp
+│   │       └── December-17.cpp
 │   └── 2027/
 │
 ├── POTD - Striver/
@@ -202,7 +203,8 @@ DSA-Cracker/
 │   │       ├── December-12.cpp
 │   │       ├── December-14.cpp
 │   │       ├── December-15.cpp
-│   │       └── December-16.cpp
+│   │       ├── December-16.cpp
+│   │       └── December-17.cpp
 │   └── 2027/
 │
 ├── Striver's 180/
@@ -233,6 +235,7 @@ DSA-Cracker/
 │   │   ├── Partition Search/
 │   │   │   └── kthElementSorterArray.cpp
 │   │   └── Search On Answer/
+│   │       ├── AggresiveCows.cpp
 │   │       ├── findNthRootOfNumber.cpp
 │   │       └── kokoEatingBananas.cpp
 │   └── Hashing/
@@ -254,6 +257,7 @@ DSA-Cracker/
 │   │   ├── uniqueSubjectPerTeacher.sql
 │   │   └── userFollowerCount.sql
 │   ├── Conditional Logic and Calculations/
+│   │   ├── appleVsOrranges.sql
 │   │   ├── instantFoodDelivery.sql
 │   │   ├── queryQualityAnalysis.sql
 │   │   ├── specialBonusCalculation.sql
@@ -373,6 +377,8 @@ DSA-Cracker/
     │   └── salesAnalysis.sql
     ├── Salespersons Without RED Orders/
     │   └── salespersonsWithoutREDOrders.sql
+    ├── Special Bonus Calculation/
+    │   └── specialBonusCalculation.sql
     ├── Students Enrolled in Courses/
     │   └── studentsEnrolledCourses.sql
     ├── Suggested Pages/
@@ -464,6 +470,7 @@ Topic-wise problems from Striver's 180 list.
 | Search in Rotated Sorted Array II | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/searchInRotatedSortedArray-II.cpp) |
 | Single Element in a Sorted Array | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/SingleElementSortedArray.cpp) |
 | Search a 2D Matrix II | Binary Search | [cpp](./Striver's%20180/Binary%20Search/Binary%20Search/%20search2DMatrixII.cpp) |
+| Aggressive Cows | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/AggresiveCows.cpp) |
 | Find Nth Root of a Number | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/findNthRootOfNumber.cpp) |
 | Koko Eating Bananas | Search On Answer | [cpp](./Striver's%20180/Binary%20Search/Search%20On%20Answer/kokoEatingBananas.cpp) |
 | K-th Element of Two Sorted Arrays | Partition Search | [cpp](./Striver's%20180/Binary%20Search/Partition%20Search/kthElementSorterArray.cpp) |
@@ -546,6 +553,7 @@ Topic-wise problems from Striver's 180 list.
 | Restaurant Payment Trends | 🟢 Easy | [sql](./SQL/Restaurant%20Payment%20Trends/restaurantPaymentTrends.sql) |
 | Sales Analysis | 🟢 Easy | [sql](./SQL/Sales%20Analysis/salesAnalysis.sql) |
 | Salespersons Without RED Orders | 🟢 Easy | [sql](./SQL/Salespersons%20Without%20RED%20Orders/salespersonsWithoutREDOrders.sql) |
+| Special Bonus Calculation | 🟢 Easy | [sql](./SQL/Special%20Bonus%20Calculation/specialBonusCalculation.sql) |
 | Students Enrolled in Courses | 🟢 Easy | [sql](./SQL/Students%20Enrolled%20in%20Courses/studentsEnrolledCourses.sql) |
 | Suggested Pages | 🟢 Easy | [sql](./SQL/Suggested%20Pages/suggestedPages.sql) |
 | Swap Consecutive Seats | 🟢 Easy | [sql](./SQL/Swap%20Consecutive%20Seats/swapConsecutiveSeats.sql) |
@@ -585,6 +593,7 @@ Topic-wise problems from Striver's 180 list.
 ### Conditional Logic and Calculations
 | Problem | Difficulty | Solution |
 |---------|-----------|----------|
+| Apples vs Oranges | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/appleVsOrranges.sql) |
 | Instant Food Delivery | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/instantFoodDelivery.sql) |
 | Query Quality Analysis | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/queryQualityAnalysis.sql) |
 | Special Bonus Calculation | 🟢 Easy | [sql](./SQL%2075/Conditional%20Logic%20and%20Calculations/specialBonusCalculation.sql) |
@@ -675,7 +684,8 @@ POTD/
 │       ├── December-13.cpp
 │       ├── December-14.cpp
 │       ├── December-15.cpp
-│       └── December-16.cpp
+│       ├── December-16.cpp
+│       └── December-17.cpp
 └── 2027/
 ```
 
@@ -751,7 +761,8 @@ POTD - Striver/
 │       ├── December-12.cpp
 │       ├── December-14.cpp
 │       ├── December-15.cpp
-│       └── December-16.cpp
+│       ├── December-16.cpp
+│       └── December-17.cpp
 └── 2027/
 ```
 
