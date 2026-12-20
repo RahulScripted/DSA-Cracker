@@ -8,8 +8,8 @@ Solutions for data structures, algorithms, coding contests, problem of the day c
 
 <br/>
 
-![C++](https://img.shields.io/badge/C++-194_Problems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-83_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-196_Problems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-85_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![LeetCode](https://img.shields.io/badge/LeetCode-POTD-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Active-22c55e?style=for-the-badge)
 
@@ -19,15 +19,15 @@ Solutions for data structures, algorithms, coding contests, problem of the day c
 
 ## Overview
 
-This repository is a collection of C++ and SQL solutions organized by learning path, problem category, contest, and date. It currently contains **277 solution files**:
+This repository is a collection of C++ and SQL solutions organized by learning path, problem category, contest, and date. It currently contains **281 solution files**:
 
 | Section | Solutions |
 |:--|--:|
 | [Problem of the Day](./POTD/) | 78 |
-| [Striver POTD](./POTD%20-%20Striver/) | 64 |
-| [SQL Problems](./SQL/) | 62 |
-| [Striver's 180](./Striver's%20180/) | 29 |
-| [SQL 75](./SQL%2075/) | 21 |
+| [Striver POTD](./POTD%20-%20Striver/) | 65 |
+| [SQL Problems](./SQL/) | 63 |
+| [Striver's 180](./Striver's%20180/) | 30 |
+| [SQL 75](./SQL%2075/) | 22 |
 | [Question Bank](./Question%20Bank/) | 18 |
 | [Contests](./Contest/) | 5 |
 
