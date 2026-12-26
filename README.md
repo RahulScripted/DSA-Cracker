@@ -8,9 +8,9 @@ Solutions for data structures, algorithms, coding contests, daily problem challe
 
 <br/>
 
-![Total](https://img.shields.io/badge/Total-296_Solutions-6366f1?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-205_Problems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-91_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Total](https://img.shields.io/badge/Total-311_Solutions-6366f1?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-214_Problems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-97_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![LeetCode](https://img.shields.io/badge/LeetCode-POTD-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Active-22c55e?style=for-the-badge)
 
@@ -20,18 +20,17 @@ Solutions for data structures, algorithms, coding contests, daily problem challe
 
 ## Overview
 
-This repository is a structured collection of C++ and SQL solutions organized by learning path, problem category, contest, and date. It currently contains **296 solution files** (**205 C++** and **91 SQL**):
+This repository is a structured collection of C++ and SQL solutions organized by learning path, problem category, contest, and date. It currently contains **311 solution files** (**214 C++** and **97 SQL**):
 
 | Section | Language | Solutions | Focus |
 |:--|:--|--:|:--|
-| [Problem of the Day](./POTD/) | C++ | 81 | Daily LeetCode POTD solutions |
-| [Striver POTD](./POTD%20-%20Striver/) | C++ | 68 | Daily Striver POTD solutions |
-| [SQL Problems](./SQL/) | SQL | 66 | Joins, aggregations, subqueries, window functions |
-| [Striver's 180](./Striver's%20180/) | C++ | 33 | Topic-wise Striver A2Z DSA problems |
-| [SQL 75](./SQL%2075/) | SQL | 25 | Topic-wise SQL 75 practice |
+| [Problem of the Day](./POTD/) | C++ | 84 | Daily LeetCode POTD solutions |
+| [Striver POTD](./POTD%20-%20Striver/) | C++ | 71 | Daily Striver POTD solutions |
+| [SQL Problems](./SQL/) | SQL | 69 | Joins, aggregations, subqueries, window functions |
+| [Striver's 180](./Striver's%20180/) | C++ | 36 | Topic-wise Striver A2Z DSA problems |
+| [SQL 75](./SQL%2075/) | SQL | 28 | Topic-wise SQL 75 practice |
 | [Question Bank](./Question%20Bank/) | C++ | 18 | Classic interview and core DSA problems |
 | [Contests](./Contest/) | C++ | 5 | Weekly and biweekly contest solutions |
-| [Practice](./Practice/) | — | 0 | Reserved for additional practice |
 
 ---
 
@@ -40,17 +39,14 @@ This repository is a structured collection of C++ and SQL solutions organized by
 ```text
 DSA-Cracker/
 ├── POTD/                 LeetCode Problem of the Day solutions
-│   ├── 2026/<Month>/     Dated C++ solutions (August – December)
-│   └── 2027/             Ready for 2027
+│   └── 2026/<Month>/     Dated C++ solutions (August – December)
 ├── POTD - Striver/       Striver Problem of the Day solutions
-│   ├── 2026/<Month>/     Dated C++ solutions (October – December)
-│   └── 2027/             Ready for 2027
+│   └── 2026/<Month>/     Dated C++ solutions (October – December)
 ├── Striver's 180/        Arrays, Binary Search, Hashing, Sliding Window & Two Pointers
 ├── Question Bank/        Common interview and practice problems
 ├── Contest/              LeetCode Weekly and Bi-Weekly contests
 ├── SQL/                  Standalone SQL problem solutions
-├── SQL 75/               Topic-wise SQL 75 practice
-└── Practice/             Reserved for additional practice
+└── SQL 75/               Topic-wise SQL 75 practice
 ```
 
 ---
@@ -60,9 +56,9 @@ DSA-Cracker/
 ### Problem of the Day
 
 - **[LeetCode POTD](./POTD/)** — Organized by year and month (`2026`: August through December)
-  - Latest: [December 23](./POTD/2026/December/December-23.cpp)
+  - Latest: [December 26](./POTD/2026/December/December-26.cpp)
 - **[Striver POTD](./POTD%20-%20Striver/)** — Daily solutions from Striver's sheet (`2026`: October through December)
-  - Latest: [December 23](./POTD%20-%20Striver/2026/December/December-23.cpp)
+  - Latest: [December 26](./POTD%20-%20Striver/2026/December/December-26.cpp)
 
 ### Data Structures & Algorithms
 
